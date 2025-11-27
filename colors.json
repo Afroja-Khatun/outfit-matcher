@@ -1,0 +1,12 @@
+{
+  "black": ["red", "gold", "white", "purple", "teal"],
+  "white": ["black", "pink", "blue", "green"],
+  "red": ["black", "white", "beige", "gold"],
+  "blue": ["white", "gray", "pink", "peach"],
+  "green": ["white", "black", "beige", "brown"],
+  "yellow": ["white", "black", "brown"],
+  "purple": ["white", "black", "gold"],
+  "pink": ["white", "black", "blue"],
+  "brown": ["cream", "white", "peach"],
+  "peach": ["white", "brown", "gold"]
+}
